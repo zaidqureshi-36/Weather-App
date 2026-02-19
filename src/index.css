@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply min-h-screen bg-gradient-to-br from-blue-900 via-blue-700 to-cyan-600;
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  .glass-morphism {
+    @apply bg-glass-bg backdrop-blur-md border border-glass-border rounded-2xl shadow-2xl;
+  }
+  
+  .glass-morphism-card {
+    @apply bg-glass-bg backdrop-blur-lg border border-glass-border rounded-xl shadow-xl;
+  }
+  
+  .glass-button {
+    @apply bg-glass-bg backdrop-blur-md border border-glass-border text-glass-text px-6 py-3 rounded-xl font-medium transition-all duration-300 hover:bg-glass-border hover:scale-105 active:scale-95;
+  }
+  
+  .glass-input {
+    @apply bg-glass-bg backdrop-blur-md border border-glass-border text-glass-text placeholder-glass-text-secondary px-4 py-3 rounded-xl focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:border-transparent transition-all duration-300;
+  }
+  
+  .weather-gradient {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.3) 0%, rgba(6, 182, 212, 0.3) 100%);
+  }
+  
+  .loading-spinner {
+    @apply animate-spin rounded-full border-4 border-glass-border border-t-cyan-400;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-glass-bg;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-glass-border rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-glass-text-secondary;
+}
