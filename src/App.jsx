@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Search, Cloud, Clock, MapPin, Waves, History, Calendar } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import CurrentWeather from './components/CurrentWeather';
 import WeatherForecast from './components/WeatherForecast';
 import HistoricalWeather from './components/HistoricalWeather';
@@ -174,6 +175,7 @@ const App = () => {
           </p>
         </footer>
       </div>
+      <Analytics />
     </div>
   );
 };
